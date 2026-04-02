@@ -1,0 +1,110 @@
+/* RESET BÁSICO */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    text-align: center;
+}
+
+/* TÍTULOS */
+h1 {
+    margin-top: 20px;
+}
+
+h2 {
+    margin-top: 30px;
+}
+
+/* BOTÃO MODO ESCURO */
+#btnDarkMode {
+    margin: 10px;
+    padding: 10px 15px;
+    border: none;
+    background-color: #333;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* CONTAINER FORM */
+.container {
+    width: 40%;
+    margin: auto;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* INPUTS */
+input {
+    display: block;
+    width: 80%;
+    margin: 10px auto;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/* BOTÃO CADASTRAR */
+button[type="submit"] {
+    padding: 10px 15px;
+    border: none;
+    background-color: green;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* MENSAGEM DE ERRO */
+#mensagemErro {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+/* LISTA DE CONVIDADOS */
+#listaConvidados {
+    margin-top: 20px;
+}
+
+/* CARD DO CONVIDADO */
+.card {
+    background-color: white;
+    width: 60%;
+    margin: 10px auto;
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+/* BOTÃO REMOVER */
+.card button {
+    margin-top: 10px;
+    padding: 5px 10px;
+    border: none;
+    background-color: red;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* MODO ESCURO */
+.dark-mode {
+    background-color: #121212;
+    color: white;
+}
+
+.dark-mode .container {
+    background-color: #1e1e1e;
+}
+
+.dark-mode .card {
+    background-color: #2c2c2c;
+    border-color: #555;
+}
+
+.dark-mode input {
+    background-color: #333;
+    color: white;
+    border: 1px solid #555;
+}

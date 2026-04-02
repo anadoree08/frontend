@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Credenciamento de Evento</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Credenciamento de Evento</h1>
+
+  <!-- BOTÃO MODO ESCURO -->
+  <button id="btnDarkMode">Modo Escuro</button>
+
+  <!-- FORMULÁRIO -->
+  <div class="container">
+    <form id="formCadastro">
+      
+      <input type="text" id="nome" placeholder="Nome">
+      <input type="email" id="email" placeholder="Email">
+      <input type="text" id="telefone" placeholder="Telefone">
+      <input type="text" id="empresa" placeholder="Empresa">
+      <input type="text" id="cargo" placeholder="Cargo">
+
+      <button type="submit">Cadastrar</button>
+
+      <!-- MENSAGEM DE ERRO -->
+      <p id="mensagemErro"></p>
+
+    </form>
+  </div>
+
+  <!-- LISTA DE CONVIDADOS -->
+  <h2>Lista de Confirmados</h2>
+  <div id="listaConvidados"></div>
+
+  <!-- SCRIPT -->
+  <script src="script.js" defer></script>
+
+</body>
+</html>
